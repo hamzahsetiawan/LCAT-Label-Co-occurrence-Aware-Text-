@@ -1,0 +1,12 @@
+{
+  "raw": 987734,
+  "valid": 3323,
+  "conflicting_groups": 21,
+  "unique_retained": 2340,
+  "train": 1872,
+  "test": 468,
+  "zero_label": 412,
+  "multilabel": 379,
+  "split_seed": 238,
+  "budget": 500
+}
